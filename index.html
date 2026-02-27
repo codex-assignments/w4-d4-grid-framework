@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="app.js" defer></script>
+    <title>CSS Grid with Tailwind</title>
+  </head>
+  <body class="p-10">
+    <h1>CSS Grid with Tailwind - A Gallery Demo</h1>
+
+
+    <main>
+        <section class="grid grid-cols-8 min-h-screen gap-4">
+            <nav class="bg-amber-300 px-5 py-3 rounded col-span-8 md:col-span-2 2xl:col-span-1  h-[vh] md:min-h-screen">
+                <ul class="flex justify-between md:flex-col">
+                    <li>Home</li>
+                    <li>Navigate Here</li>
+                    <li>Sign Up</li>
+                </ul>
+            </nav>
+            <div class="grid gap-4 grid-cols-1 lg:grid-cols-2 2xl:grid-cols-3 col-span-8 md:col-span-6 2xl:col-span-7">
+                <div class="rounded p-4 bg-blue-300 text-white min-h-80">A</div>
+                <div class="rounded p-4 bg-red-300 text-white min-h-80">B</div>
+                <div class="rounded p-4 bg-green-300 text-white min-h-80">C</div>
+                <div class="rounded p-4 bg-purple-300 text-white min-h-80">D</div>
+                <div class="rounded p-4 bg-yellow-300 text-white min-h-80">E</div>
+                <div class="rounded p-4 bg-cyan-300 text-white min-h-80">F</div>
+            </div>
+        </section>
+
+</main>
+        <section class="flex flex-col md:flex-row justify-center gap-10 items-center mt-10">
+          <img src="https://placehold.co/100" alt="">
+          <img src="https://placehold.co/100" alt="">
+          <img src="https://placehold.co/100" alt="">
+        </section>
+  </body>
+</html>
